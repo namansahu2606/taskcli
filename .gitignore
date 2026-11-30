@@ -1,0 +1,8 @@
+# Compiled binary
+/taskcli
+*.exe
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
